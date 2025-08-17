@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padaria do Bairro - Feedback</title>
+</head>
+<link rel="stylesheet" href="estilo.css">
+
+<body>
+    <h1>Feedback</h1>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>👤 Informações Pessoais</legend>
+
+            <label for="nome-feedback">Nome (opcional)</label>
+            <input type="text" id="nome-feedback" name="nome" placeholder="Seu nome" />
+
+            <label for="email-feedback">Email (opcional)</label>
+            <input type="email" id="email-feedback" name="email" placeholder="seuemail@exemplo.com" />
+        </fieldset>
+
+        <fieldset>
+            <legend>🍞 Produto/Serviço Avaliado *</legend>
+
+            <label for="produto">Selecione o item avaliado</label>
+            <select id="produto" name="produto" required>
+                <option value="" disabled selected>Escolha um item</option>
+                <option>🥖 Pães tradicionais</option>
+                <option>🍰 Doces e bolos</option>
+                <option>🥐 Salgados</option>
+                <option>👥 Atendimento</option>
+                <option>🏠 Ambiente</option>
+                <option>💲 Preços</option>
+            </select>
+        </fieldset>
+
+        <fieldset>
+            <legend>🌟 Avaliação Geral *</legend>
+
+            <label><input type="radio" name="avaliacao" value="Excelente" required /> 🌟 Excelente</label>
+            <label><input type="radio" name="avaliacao" value="Bom" /> 👍 Bom</label>
+            <label><input type="radio" name="avaliacao" value="Regular" /> 😐 Regular</label>
+            <label><input type="radio" name="avaliacao" value="Ruim" /> 👎 Ruim</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>✍️ Comentários</legend>
+
+            <label for="comentarios">Comentário adicional</label>
+            <textarea id="comentarios" name="comentarios" rows="4"
+                placeholder="Conte-nos mais sobre sua experiência..."></textarea>
+
+            <label><input type="checkbox" name="recomendaria" /> 👍 Recomendaria para amigos?</label>
+            <label><input type="checkbox" name="autoriza" /> 📰 Autoriza publicação do depoimento?</label>
+        </fieldset>
+         <br>
+        <button type="submit">Enviar Feedback</button>
+        <button type="reset">Limpar</button>
+    </form>
+    <br>
+    <a href="index.html">Voltar ao Inicio</a>
+</body>
+
+</html>

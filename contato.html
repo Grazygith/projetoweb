@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padaria do Bairro - Contato</title>
+</head>
+<link rel="stylesheet" href="estilo.css">
+
+<body>
+    <h1>Contato</h1>
+    <main>
+        <header>
+            <h1>📝✉️ Formulário de Contato Geral</h1>
+            <p>Preencha os campos obrigatórios (<abbr title="Obrigatório">*</abbr>) para enviar sua mensagem.</p>
+        </header>
+
+        <form action="#" method="post">
+            <fieldset>
+                <legend>👤 Informações Pessoais</legend>
+
+                <label for="nome">Nome completo <abbr title="Obrigatório">*</abbr></label>
+                <input type="text" id="nome" name="nome" required placeholder="Seu nome completo" autocomplete="name" />
+
+                <label for="email">📧 Email <abbr title="Obrigatório">*</abbr></label>
+                <input type="email" id="email" name="email" required placeholder="seuemail@exemplo.com"
+                    autocomplete="email" />
+
+                <label for="telefone">📞 Telefone (opcional)</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(11) 91234-5678"
+                    pattern="^\(?\d{2}\)?\s?\d{4,5}-?\d{4}$"
+                    title="Use um número brasileiro válido, por exemplo: (11) 91234-5678" autocomplete="tel" />
+                <small>Formato aceito: (DD) 9XXXX-XXXX ou (DD) XXXX-XXXX.</small>
+            </fieldset>
+
+            <fieldset>
+                <legend>📋 Detalhes da Mensagem</legend>
+
+                <label for="assunto">Assunto <abbr title="Obrigatório">*</abbr></label>
+                <select id="assunto" name="assunto" required>
+                    <option value="" disabled selected>Selecione um assunto</option>
+                    <option>ℹ️ Informações gerais</option>
+                    <option>⚠️ Reclamação</option>
+                    <option>💡 Sugestão</option>
+                    <option>🌟 Elogio</option>
+                    <option>🎂 Pedido especial</option>
+                    <option>❓ Outros</option>
+                </select>
+
+                <label for="mensagem">✍️ Mensagem <abbr title="Obrigatório">*</abbr></label>
+                <textarea id="mensagem" name="mensagem" rows="6" required minlength="10"
+                    placeholder="Escreva sua mensagem com detalhes..."></textarea>
+                <small>Mínimo de 10 caracteres.</small>
+            </fieldset>
+
+            <div class="actions">
+                <br>
+                <button type="submit">Enviar mensagem</button>
+                <button type="reset">Limpar formulário</button>
+            </div>
+        </form>
+        <br>
+        <a href="index.html">Voltar ao Inicio</a>
+        <footer>
+            <p><small>Campos marcados com <abbr title="Obrigatório">*</abbr> são obrigatórios.</small></p>
+        </footer>
+    </main>
+</body>
+
+</html>
